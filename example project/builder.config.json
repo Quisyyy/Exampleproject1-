@@ -1,0 +1,6 @@
+{
+    "command": "run dev",
+    "serverUrl": "http://localhost443",
+    "authenticateProxy": false,
+    "commitMode": "commits"
+}
